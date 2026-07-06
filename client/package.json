@@ -1,0 +1,30 @@
+{
+  "name": "smart-tourist-client",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "framer-motion": "latest",
+    "leaflet": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-icons": "latest",
+    "react-leaflet": "latest",
+    "react-router-dom": "latest",
+    "react-toastify": "latest",
+    "recharts": "^2.15.0",
+    "socket.io-client": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "latest",
+    "@vitejs/plugin-react": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "vite": "latest"
+  }
+}

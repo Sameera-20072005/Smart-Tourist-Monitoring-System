@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.glass {
+  @apply bg-white/10 dark:bg-slate-900/60 backdrop-blur border border-white/20 dark:border-slate-700;
+}

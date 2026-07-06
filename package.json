@@ -1,0 +1,12 @@
+{
+  "name": "smart-tourist-safety-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm install",
+    "dev": "concurrently -n SERVER,CLIENT -c magenta,green \"npm run dev --prefix server\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}

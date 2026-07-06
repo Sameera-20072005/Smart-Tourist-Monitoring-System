@@ -1,0 +1,10 @@
+{
+  "tourists": [
+    { "id": "T-101", "name": "Ananya", "lat": 28.6139, "lng": 77.209, "speed": 6 },
+    { "id": "T-102", "name": "Rahul", "lat": 28.6160, "lng": 77.2180, "speed": 1 }
+  ],
+  "geofences": [
+    { "name": "High Theft Zone", "lat": 28.6139, "lng": 77.209, "radius": 850 },
+    { "name": "Night Caution Zone", "lat": 28.6210, "lng": 77.215, "radius": 600 }
+  ]
+}
